@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
   "status": "published_analysis",
-  "analysis_date": "2026-12-02",
-  "target_trade_date": "2026-12-03",
-  "report_sha256": "3d297d947383cb557465e816e5406f1acb8309d147e99325129498e76eaa102a",
-  "html_sha256": "7cf0077e6af1e9786743998b74cd0a157d8be4ba8a2bd26e546056995aa26a00"
+  "analysis_date": "2026-12-03",
+  "target_trade_date": "2026-12-04",
+  "report_sha256": "0ac8a95bf49d34ad14112cc9f56d17a2bd77d61b9b8e49db0614b5d96de2778e",
+  "html_sha256": "98e05bd245b44591ba899ddba7e8235ff3b9c8bfa95195bf847bf57692942986"
 }
